@@ -1,5 +1,6 @@
 # Hardware
 * Raspberry Pi
+* [Motor Hat by Adafruit](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi)
 * Sensor (Distanz, Erschütterung oder Helligkeit)
 * 6 Motoren (Servo oder ...)
 
