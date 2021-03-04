@@ -7,6 +7,9 @@ Breadboard Schaltplan
 ![](https://www.smarthome-tricks.de/wp-content/uploads/2018/06/arduiono_breadboard.png)
 ![Breadboard](https://starthardware.org/wp-content/uploads/2014/10/4_2_breadboard1.png)
 
+# Raspberry Pi einrichten
+[Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
+
 # Überlegungen / Ideen
 ## Figur 1 + Figur 2 unterscheiden
 * Wird es Bewegungen geben, die identisch sind?
