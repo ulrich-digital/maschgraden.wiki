@@ -4,6 +4,7 @@
 ![Raspberry Pi mit Adafruit Hat](http://www.ulrich.digital/maschgraden_fenster/raspberry_pi_Motor_Hat_iso_demo_03B_ORIG.jpg)
 
 Breadboard Schaltplan
+![](https://www.smarthome-tricks.de/wp-content/uploads/2018/06/arduiono_breadboard.png)
 ![Breadboard](https://starthardware.org/wp-content/uploads/2014/10/4_2_breadboard1.png)
 
 # Überlegungen / Ideen
