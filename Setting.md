@@ -3,6 +3,9 @@
 [Stacking Hats von Adafruit](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
 ![Raspberry Pi mit Adafruit Hat](http://www.ulrich.digital/maschgraden_fenster/raspberry_pi_Motor_Hat_iso_demo_03B_ORIG.jpg)
 
+Breadboard Schaltplan
+![Breadboard](https://starthardware.org/wp-content/uploads/2014/10/4_2_breadboard1.png)
+
 # Überlegungen / Ideen
 ## Figur 1 + Figur 2 unterscheiden
 * Wird es Bewegungen geben, die identisch sind?
