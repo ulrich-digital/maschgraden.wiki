@@ -5,11 +5,12 @@
 * IP am Raspberry Pi abfragen mit `hostname -I`
 * über ssh: `ssh pi@192.168.1.xxx`
 
-* Abfragen, ob Git bereits installiert ist mit: `$ which git`
-* Wenn nötig, [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
+
 
 # Repository verwenden
-[Ausführliche Anleitung](https://git-scm.com/book/de/v2/Git-Grundlagen-%C3%84nderungen-nachverfolgen-und-im-Repository-speichern)
+* Abfragen, ob Git bereits installiert ist mit: `$ which git`
+* Wenn nötig, [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
+### Navigieren [Ausführliche Anleitung](https://git-scm.com/book/de/v2/Git-Grundlagen-%C3%84nderungen-nachverfolgen-und-im-Repository-speichern)
 * mit `$ cd` in das gewünschte Verzeichnis navigieren: `$ cd mein_ordner` 
 * von dort aus, gewünschtes Repository holen: `$ git clone https://github.com/matthiasulrich/maschgraden`
 
