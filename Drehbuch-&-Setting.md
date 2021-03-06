@@ -10,16 +10,16 @@
 11. Maschgraden schauen gerade aus.
 13. Maschgraden senken sich.
 
-# Überlegungen / Ideen
-## Figur 1 + Figur 2 unterscheiden
+## Überlegungen / Ideen
+### Figur 1 + Figur 2 unterscheiden
 * Wird es Bewegungen geben, die identisch sind?
 * Oder sollen möglichst viele Parameter individuell anpassbar sein?
 * Wenn viele Parameter individuell anpassbar sind, könnte dies die beiden Figuren besser/unterschiedlicher charakterisieren.
 
-# Steuerung Setting
+# Setting
 ![Hardware-Topologie Skizze](http://www.ulrich.digital/maschgraden_fenster/hardware_v1.jpg)
 
-# Hardware
+## Hardware
 * Raspberry Pi
 * [Motor Hat by Adafruit](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi)
 * Sensor (Distanz, Erschütterung oder Helligkeit)
