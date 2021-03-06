@@ -30,6 +30,20 @@ Mit dem Befehl `$ git pull` werden die Inhalte aus dem Repository heruntergelade
 * `$ git commit -m "Kommentar"`
 * `$git push`
 
+# Python - erste Schritte
+* Python-File über Kommandozeile ausführen mit `$ python filename.py`
+
+# Terminal-Befehle
+* `rm` - Remove
+* `cd` - Change Directory
+* `sudo` - Befehl als root ausführen
+
+## Kleiner Spass für zwischendurch
+* `$ alias bitte="sudo"`
+* `$ bitte apt-get update`
+* `$ bitte shutdown -h now`
+
+
 # Motoren ansteuern
 * [Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
 * [Motoren ansteuern](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor)
