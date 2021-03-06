@@ -19,7 +19,10 @@ Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind,
 Mit dem Befehl `$ git pull` werden die Inhalte aus dem Repository heruntergeladen.
 
 ## Dateien löschen
-`$ git rm <Datei>`, dann `$ git commit -m "Kommentar"`, dann `$git push`
+* `$ git rm <Datei>`
+* `$ git add <Datei>`
+* `$ git commit -m "Kommentar"`
+* `$git push`
 
 # Motoren ansteuern
 * [Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
