@@ -2,14 +2,16 @@
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
 * Abfragen, ob Git bereits installiert ist mit: `$ which git`
 * Wenn nötig, [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
-* Repository auf Raspi ziehen mit: `$ git clone https://github.com/<user-name>/<repository-name>`
 
-# Verbindung Github Raspberry
+# Github auf Raspberry Pi anwenden
+* mit `$ cd` in das gewünschte Verzeichnis navigieren: `$ cd mein_ordner` 
+* von dort aus, Repository holen: `$ git clone https://github.com/<user-name>/<repository-name>`
+
 ## Aktualisierung von Lokal zu Github
 Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind, sollen diese dem Repository hinzugefügt werden.
 * zuerst müssen die lokal getätigt Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname.suffix, also zum Beispiel `$ git add README.md`
 * mit `$git status` wird die vorgemerkte Datei nun angezeigt.
-* mit `$ git commit-m "Hier könnte Ihr Kommentar stehen"` einen Kommentar zu den Änderungen verfassen
+* mit `$ git commit -m "Hier könnte Ihr Kommentar stehen"` einen Kommentar zu den Änderungen verfassen
 * mit `$ git push` Änderungen hochladen
 
 
