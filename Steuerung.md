@@ -1,6 +1,6 @@
 # Raspberry Pi aufsetzen
-[Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
-[Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
+* [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
+* [Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
 
 ![Raspberry Pi mit Adafruit Hat](http://www.ulrich.digital/maschgraden_fenster/raspberry_pi_Motor_Hat_iso_demo_03B_ORIG.jpg)
 
