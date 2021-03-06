@@ -4,6 +4,7 @@
 * [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
 * Repository auf Raspi ziehen mit: `$ git clone https://github.com/<user-name>/<repository-name>`
 
+# Verbindung Github Raspberry
 ## Änderungen auf dem Raspi vornehmen
 * zuerst müssen die Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname
 
