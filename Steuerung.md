@@ -10,6 +10,7 @@ Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind,
 * zuerst müssen die lokal getätigt Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname.suffix, also zum Beispiel `$ git add README.md`
 * mit `$git status` wird die vorgemerkte Datei nun angezeigt.
 * mit `$ git commit-m "Hier könnte Ihr Kommentar stehen"` einen Kommentar zu den Änderungen verfassen
+* mit `$ git push` Änderungen hochladen
 
 
 # Motoren ansteuern
