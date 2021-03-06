@@ -3,6 +3,11 @@
 * Abfragen, ob Git bereits installiert ist mit: `$ which git`
 * [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
 * Repository auf Raspi ziehen mit: `$ git clone https://github.com/<user-name>/<repository-name>`
+
+## Änderungen auf dem Raspi vornehmen
+* zuerst müssen die Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname
+
+
 # Motoren ansteuern
 * [Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
 * [Motoren ansteuern](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor)
