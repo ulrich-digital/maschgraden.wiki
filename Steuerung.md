@@ -6,7 +6,7 @@
 
 # Verbindung Github Raspberry
 ## Änderungen auf dem Raspi vornehmen
-* zuerst müssen die Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname
+* zuerst müssen die Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname.suffix, also zum Beispiel `$ git add README.md`
 
 
 # Motoren ansteuern
