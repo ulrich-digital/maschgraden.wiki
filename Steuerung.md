@@ -1,7 +1,7 @@
 # Raspberry Pi aufsetzen
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
 * Abfragen, ob Git bereits installiert ist mit: `$ which git`
-* [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
+* Wenn nötig, [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
 * Repository auf Raspi ziehen mit: `$ git clone https://github.com/<user-name>/<repository-name>`
 
 # Verbindung Github Raspberry
