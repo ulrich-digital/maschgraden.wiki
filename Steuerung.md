@@ -16,7 +16,7 @@ Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind,
 * mit `$ git push` Änderungen hochladen
 
 ## Aktualisierung von Github zu Lokal
-
+Mit dem Befehl `$ git pull` werden die Inhalte aus dem Repository heruntergeladen.
 
 # Motoren ansteuern
 * [Adafruit HAT adressieren](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
