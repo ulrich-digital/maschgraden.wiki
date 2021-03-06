@@ -6,7 +6,7 @@
 
 # Verbindung Github Raspberry
 ## Aktualisierung von Lokal zu Github
-Wenn auf der lokalen Arbeitsstation Änderungen am Code, vorgenommen worden sind, sollen diese dem Repository hinzugefügt werden.
+Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind, sollen diese dem Repository hinzugefügt werden.
 * zuerst müssen die lokal getätigt Änderungen für den Commit vorgemerkt werden mit `$ git add` gefolgt vom Dateiname.suffix, also zum Beispiel `$ git add README.md`
 
 
