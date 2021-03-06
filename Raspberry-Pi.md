@@ -2,6 +2,7 @@
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
 
 # Externer Zugriff
+* IP am Raspberry Pi abfragen mit `hostname -I`
 * über ssh: `ssh pi@192.168.1.xxx`
 
 * Abfragen, ob Git bereits installiert ist mit: `$ which git`
