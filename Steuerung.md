@@ -5,7 +5,7 @@
 
 # Github auf Raspberry Pi anwenden
 * mit `$ cd` in das gewünschte Verzeichnis navigieren: `$ cd mein_ordner` 
-* von dort aus, Repository holen: `$ git clone https://github.com/<user-name>/<repository-name>`
+* von dort aus, gewünschtes Repository holen: `$ git clone https://github.com/matthiasulrich/maschgraden`
 
 ## Aktualisierung von Lokal zu Github
 Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind, sollen diese dem Repository hinzugefügt werden.
@@ -13,6 +13,8 @@ Wenn auf der lokalen Arbeitsstation Änderungen am Code vorgenommen worden sind,
 * mit `$git status` wird die vorgemerkte Datei nun angezeigt.
 * mit `$ git commit -m "Hier könnte Ihr Kommentar stehen"` einen Kommentar zu den Änderungen verfassen
 * mit `$ git push` Änderungen hochladen
+
+## Aktualisierung von Github zu Lokal
 
 
 # Motoren ansteuern
