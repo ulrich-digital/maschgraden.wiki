@@ -3,7 +3,7 @@
 * Abfragen, ob Git bereits installiert ist mit: `$ which git`
 * Wenn nötig, [Github auf Pi installieren](https://geektechstuff.com/2019/09/09/introduction-to-github-raspberry-pi/)
 
-# Github auf Raspberry Pi anwenden
+# Repository verwenden
 * mit `$ cd` in das gewünschte Verzeichnis navigieren: `$ cd mein_ordner` 
 * von dort aus, gewünschtes Repository holen: `$ git clone https://github.com/matthiasulrich/maschgraden`
 
