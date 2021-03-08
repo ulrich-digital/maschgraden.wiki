@@ -1,6 +1,7 @@
 # Raspberry Pi aufsetzen
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
 * Circuit-Python auf Raspberry Pi systemweit installieren mit `sudo pip3 install adafruit-circuitpython-motorkit`
+Raspi auf Python Version 3.5 umschalten
 
 # Externer Zugriff
 * IP am Raspberry Pi abfragen mit `hostname -I`
