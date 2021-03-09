@@ -2,7 +2,11 @@
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
 * [Adafruit-Blinka](https://pypi.org/project/Adafruit-Blinka/) auf Raspberry Pi systemweit installieren mit `sudo pip3 install Adafruit-Blinka`
 * Circuit-Python auf Raspberry Pi systemweit installieren mit `sudo pip3 install adafruit-circuitpython-motorkit`
-Raspi auf Python [Version 3](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi) umschalten
+
+### Default Python Version umstellen
+* Python Version abfragen mit `python --version`
+* Die Datei .bashrc öffnen mit `nano ~/.bashrc` und am Ende folgendes dazufügen `alias python='/usr/bin/python3'`, speichern, schliessen
+[Quelle: ](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi) umschalten
 
 # Externer Zugriff
 * IP am Raspberry Pi abfragen mit `hostname -I`
