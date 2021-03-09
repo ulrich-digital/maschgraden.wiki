@@ -1,5 +1,6 @@
 # Raspberry Pi aufsetzen
 * [Raspberry Pi aufsetzen](https://www.elektronik-kompendium.de/sites/raspberry-pi/1906291.htm)
+* [Adafruit-Blinka](https://pypi.org/project/Adafruit-Blinka/) auf Raspberry Pi systemweit installieren mit `sudo pip3 install Adafruit-Blinka`
 * Circuit-Python auf Raspberry Pi systemweit installieren mit `sudo pip3 install adafruit-circuitpython-motorkit`
 Raspi auf Python [Version 3](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi) umschalten
 
