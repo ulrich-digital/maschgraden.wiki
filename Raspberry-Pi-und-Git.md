@@ -17,6 +17,7 @@ Bevor die Software / der Code getestet werden kann, muss der Adafruit Hat verlö
 # Externer Zugriff
 * IP am Raspberry Pi abfragen mit `hostname -I`
 * über ssh: `ssh pi@192.168.1.xxx`
+* Verbindung beenden mit `$ ~.`
 
 
 
