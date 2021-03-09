@@ -10,7 +10,7 @@
 * Mit `ctrl+o` speichern
 * Mit `ctrl+x` schliessen
 * Mit `source ~/.bashrc` aktualisieren und mit `python --version` kontrollieren
-*[Quelle](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi)
+* [Quelle](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi)
 
 # Externer Zugriff
 * IP am Raspberry Pi abfragen mit `hostname -I`
