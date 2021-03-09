@@ -5,8 +5,12 @@
 
 ### Default Python Version umstellen
 * Python Version abfragen mit `python --version`
-* Die Datei .bashrc öffnen mit `nano ~/.bashrc` und am Ende folgendes dazufügen `alias python='/usr/bin/python3'`, speichern, schliessen
-[Quelle: ](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi) umschalten
+* Die Datei .bashrc öffnen mit `nano ~/.bashrc`
+* am Ende folgendes dazufügen `alias python='/usr/bin/python3'` und `alias pip=pip3`
+* Mit `ctrl+o` speichern
+* Mit `ctrl+x` schliessen
+* Mit `source ~/.bashrc` aktualisieren und mit `python --version` kontrollieren
+*[Quelle](https://learn.sparkfun.com/tutorials/python-programming-tutorial-getting-started-with-the-raspberry-pi/configure-your-pi)
 
 # Externer Zugriff
 * IP am Raspberry Pi abfragen mit `hostname -I`
