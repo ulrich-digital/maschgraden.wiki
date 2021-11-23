@@ -70,3 +70,5 @@ Mit dem Befehl `$ git pull` werden die Inhalte aus dem Repository heruntergelade
 
 ## Allgemeines zur Hardware
 [Stacking Hats von Adafruit](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
+
+![Stepper gross](http://www.ulrich.digital/files/g3d10131_gr_2.jpg)
