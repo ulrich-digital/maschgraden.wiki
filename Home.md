@@ -13,7 +13,7 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 
 ### Motoren
 * 2x Körper-Aufrichter
-* 2x Handwinker
+* 2x Handwinkler
 * 2x Kopf-Dreher
 * 2x Kopf-Neiger
 * 1x Orangen-Rad
@@ -30,3 +30,22 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 * 3x Scheinwerfer im Fenster
 * https://learn.adafruit.com/adafruit-stemma-non-latching-mini-relay
 * 1 Licht bei Orangen-Ausgabe
+
+
+
+Vorhandenes Material:
+* 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
+* 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
+* 3x Rasperry Pi 3 Model B 
+
+Zusätzlich benötigtes Material:
+* 1/2x Aktivboxen / Lautsprecher (3.5 Klinke / Analog)
+* 1x Kabel/Adapter Klinke 3.5 auf Lautsprecher / Aktivboxen
+* 1x Halbleiterrelais 230V
+* 2x LED / Spots
+* 1x Nachtischlampe 230V
+* 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
+* 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
+* 6x Stacking Header 
+* 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223]
+
