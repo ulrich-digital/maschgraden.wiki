@@ -9,12 +9,20 @@ Setup für Maschgraden-Schaufenster
 ### Raspberry Pi
 
 ### Motoren
-* 5x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description 
-* 5x Adafruit Stacking Header https://www.adafruit.com/product/2223
+* 2x Körper-Aufrichter
+* 2x Handwinker
+* 2x Kopf-Dreher
+* 2x Kopf-Neiger
+* 1x Orangen-Rad
+  
+= 10x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description
+
 
 ### Lautsprecher
-
+* 1x Narrentanz
+* 1x "Ping" bei Orangenausgabe
 
 ### Licht
-* 3x Scheinwerfer
+* 3x Scheinwerfer im Fenster
 * https://learn.adafruit.com/adafruit-stemma-non-latching-mini-relay
+* 1 Licht bei Orangen-Ausgabe
