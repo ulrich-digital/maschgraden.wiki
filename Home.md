@@ -5,6 +5,9 @@ Setup für Maschgraden-Schaufenster
 ### Anweisung an Schaufenster-Scheibe
 "Klopfe an die Scheibe und wecke die Maschgraden auf"
 
+## Recherche
+https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
+
 ## Hardware
 ### Raspberry Pi
 
