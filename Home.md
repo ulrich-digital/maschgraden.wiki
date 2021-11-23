@@ -39,8 +39,7 @@ Vorhandenes Material:
 * 3x Rasperry Pi 3 Model B 
 
 Zusätzlich benötigtes Material:
-* 1/2x Aktivboxen / Lautsprecher (3.5 Klinke / USB Speaker) 
-* 1x Kabel/Adapter Klinke 3.5 auf Lautsprecher / Aktivboxen [https://www.adafruit.com/product/3369]
+* 1x Mini External USB Stereo Speaker / USB Powered Speakers / Aktivboxen über Klinke
 * 1x Halbleiterrelais 230V
 * 2x LED / Spots
 * 1x Nachtischlampe 230V
