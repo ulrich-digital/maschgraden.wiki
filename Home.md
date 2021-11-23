@@ -8,5 +8,6 @@ Setup für Maschgraden-Schaufenster
 ## Hardware
 * Raspberry Pi
 * 5x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description 
+* 5x Adafruit Stacking Header https://www.adafruit.com/product/2223
 * Lautsprecher
 * 3x Scheinwerfer
