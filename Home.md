@@ -18,7 +18,8 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 * 2x Kopf-Neiger
 * 1x Orangen-Rad
   
-= 10x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description
+= 5x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description
+(2 Stepper pro HAT)
 
 
 ### Lautsprecher
