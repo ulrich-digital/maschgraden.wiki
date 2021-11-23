@@ -37,6 +37,8 @@ Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
 * 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
 * 3x Rasperry Pi 3 Model B 
+* 1x Piezo Buzzer - PS1240 [https://www.adafruit.com/product/160]
+* Large Enclosed Piezo Element w/Wires [https://www.adafruit.com/product/1739]
 
 Zusätzlich benötigtes Material:
 * 1x Mini External USB Stereo Speaker / USB Powered Speakers / Aktivboxen über Klinke
