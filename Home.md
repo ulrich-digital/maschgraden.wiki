@@ -39,13 +39,12 @@ Vorhandenes Material:
 * 3x Rasperry Pi 3 Model B 
 
 Zusätzlich benötigtes Material:
-* 1/2x Aktivboxen / Lautsprecher (3.5 Klinke / Analog)
-* 1x Kabel/Adapter Klinke 3.5 auf Lautsprecher / Aktivboxen
+* 1/2x Aktivboxen / Lautsprecher (3.5 Klinke / USB Speaker) 
+* 1x Kabel/Adapter Klinke 3.5 auf Lautsprecher / Aktivboxen [https://www.adafruit.com/product/3369]
 * 1x Halbleiterrelais 230V
 * 2x LED / Spots
 * 1x Nachtischlampe 230V
-* 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
-* 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
-* 6x Stacking Header 
-* 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223]
+* 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA [https://www.adafruit.com/product/324] (1 Reserve)
+* 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) [https://www.adafruit.com/product/2348] (1 Reserve)
+* 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223] (2 Reserve)
 
