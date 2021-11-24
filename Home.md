@@ -67,12 +67,12 @@ Bisher:
 - Test Sensor (ausstehend) 
 
 Vorgehensweise/Projektbeschreibung:
-- vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?, Kompetenzen/Wissen?)
-- Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
 - Inventar Material/vorh. Material
 - Zeitplan (Soll/Haben/Fokus Was bis wann?)
 - Übersichtsplan/Skizze mit Abmessungen, Detail: Mechanik/Konstruktion, Beschreibung der Bewegungen/Mechanik (Umlenkung/Getriebe/Kraftübertragung)
-- Detailbeschreibung Bewegungabläufe
+- Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung)
+- vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?, Kompetenzen/Wissen?)
+- Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
 - Prüfung Umsetzung / Anforderungen, abschl. Klärung Bauteile, Materialien 
 - Materialbezug, Bestellung der nötigen Teile/Hardware (10 - 15 Tage)
 - Bau Skelett, Trägerkonstruktion mit Hardware, Wireframing 
