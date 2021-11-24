@@ -31,7 +31,7 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 * https://learn.adafruit.com/adafruit-stemma-non-latching-mini-relay
 * 1 Licht bei Orangen-Ausgabe
 
-
+***********************
 
 Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
