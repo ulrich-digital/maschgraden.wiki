@@ -51,3 +51,11 @@ Zusätzlich benötigtes Material:
 Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
 
+Ähnliche Projekte:
+How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
+https://www.youtube.com/watch?v=7m1dUC_UUts
+
+Katze mit Kopfdrehung:
+https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
+
+
