@@ -69,7 +69,7 @@ Bisher:
 Vorgehensweise/Projektbeschreibung:
 - Recherche: vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?, Kompetenzen/Wissen?)
 - Übersichtsplan/Skizze mit Abmessungen, Detail: Mechanik/Konstruktion, Beschreibung der Bewegungen/Mechanik (Umlenkung/Getriebe/Kraftübertragung)
-- Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung)
+- Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente)
 - Zeitplan (Soll/Haben/Fokus Was bis wann?)
 - Inventar Material/vorh. Material
 - Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
