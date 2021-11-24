@@ -64,6 +64,7 @@ Bisher:
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
 - Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
 - Schema vorbehaltliche Bauteile: https://app.creately.com/diagram/ivbgEmYebxK/
+- Robot Servo Metal gear [https://www.aliexpress.com/item/692954479.html]
 - Recherche Flaschenzug: https://www.maschinenbau-wissen.de/skript3/mechanik/kinetik/285-flaschenzug-berechnen
 - Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
 - Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A
