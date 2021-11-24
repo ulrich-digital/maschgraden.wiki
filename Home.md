@@ -85,4 +85,12 @@ Vorgehensweise/Projektbeschreibung:
 
 
 
+Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente):
+- Oberkörper Hebel 30 Grad, Hebel ca. 60 cm, Gewicht 1000g -> ca. 7Nm
+- Unterarm Hebel 45 Grad, Hebel ca. 35 cm, Gewicht 500g -> ca. 2Nm
+- Handgelenk Drehung 90 Grad, Gewicht 300g
+- Kopf Hebel 30 Grad ca. 20 cm, Gewicht 250g -> 0.5Nm
+- Kopf Drehung 120 Grad, Gewicht 250g
+
+
 
