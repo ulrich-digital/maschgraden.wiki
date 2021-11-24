@@ -60,8 +60,9 @@ https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
 Bisher:
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
-- Recherche zus. Hardware bei Adafruit
+- Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
 - Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
+- Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A 
 
 Vorgehensweise:
 - vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?)
