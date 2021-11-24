@@ -59,19 +59,29 @@ Katze mit Kopfdrehung (Zeitl. Aufwand: 3-4 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
 Bisher:
+- Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse 
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
 - Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
 - Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
-- Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A 
+- Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A
+- Test Sensor (ausstehend) 
 
-Vorgehensweise:
-- vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?)
+Vorgehensweise/Projektbeschreibung:
+- vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?, Kompetenzen/Wissen?)
 - Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
-- Inventar Material, vorh. Material
-- Zeitplan (Termine)
-- Idee / Skizze Konstruktion (Umlenkung/Getriebe/Kraftübertragung) 
-- Materialbezug, Bestellung der nötigen Teile/Hardware
-- 
+- Inventar Material/vorh. Material
+- Zeitplan (Soll/Haben/Fokus Was bis wann?)
+- Übersichtsplan/Skizze mit Abmessungen, Detail: Mechanik/Konstruktion, Beschreibung der Bewegungen/Mechanik (Umlenkung/Getriebe/Kraftübertragung)
+- Detailbeschreibung Bewegungabläufe
+- Prüfung Umsetzung / Anforderungen, abschl. Klärung Bauteile, Materialien 
+- Materialbezug, Bestellung der nötigen Teile/Hardware (10 - 15 Tage)
+- Bau Skelett, Trägerkonstruktion mit Hardware, Wireframing 
+- Programmierung der einzelnen Ansteurungen (Bewegungen)
+- Test Mechanik und Bewegungen (Geschwindigkeit) einzeln
+- Fehlerkorrekturen, Anpassungen Mechanik 
+- Scripte aneinanderhängen, zusammenführen und gesamter Ablauf testen
+- Einpacken, Überziehen des Skeletts, Ausstopfen/polstern
+
 
 
 
