@@ -76,6 +76,7 @@ Vorgehensweise/Projektbeschreibung:
 - Inventar Material/vorh. Material
 - Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
 - Prüfung Umsetzung / Anforderungen, abschl. Klärung Bauteile, Materialien 
+- Bauteilliste
 - Materialbezug, Bestellung der nötigen Teile/Hardware (10 - 15 Tage)
 - Bau Skelett, Trägerkonstruktion mit Hardware, Wireframing 
 - Zusammenbau Hardware (Löten, Stecken, Verkabeln)
