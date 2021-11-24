@@ -59,7 +59,7 @@ Katze mit Kopfdrehung (Zeitl. Aufwand: 3-4 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
 Bisher:
-- Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse 
+- Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
 - Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
 - Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
