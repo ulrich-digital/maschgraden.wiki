@@ -45,6 +45,7 @@ Zusätzlich benötigtes Material:
 * 2x LED / Spots
 * 1x Nachtischlampe 230V
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA [https://www.adafruit.com/product/324] (1 Reserve)
+  Anstatt Spepper eher Servo Motoren verwenden : Standard Size - High Torque - Metal Gear Servo Drehmoment: 10 kg-cm [https://www.adafruit.com/product/1142]
 * 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) [https://www.adafruit.com/product/2348] (1 Reserve)
 * 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223] (2 Reserve)
 
