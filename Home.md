@@ -62,6 +62,7 @@ Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
 - Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
+- Schema vorbehaltliche Bauteile: https://app.creately.com/diagram/ivbgEmYebxK/
 - Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
 - Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A
 - Test Sensor (ausstehend) 
@@ -92,5 +93,5 @@ Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmoment
 - Kopf Hebel 30 Grad ca. 20 cm, Gewicht 250g -> 0.5Nm
 - Kopf Drehung 120 Grad, Gewicht 250g
 
-
-
+Geschätzte Zeit anhand Beispielprojekt (2 Motoren): https://learn.adafruit.com/wizzy-a-needle-felted-cat/details-dot-dot-dot-details
+ca. 3. Monate
