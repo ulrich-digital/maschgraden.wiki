@@ -52,12 +52,25 @@ Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
 
 Ähnliche Projekte:
-
 How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
 https://www.youtube.com/watch?v=7m1dUC_UUts
 
-Katze mit Kopfdrehung:
-
+Katze mit Kopfdrehung (Zeitl. Aufwand: 3-4 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
+
+Bisher:
+- Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
+- Recherche zus. Hardware bei Adafruit
+- Test Ansteuerung Stepper Motor NEMA-17 mit Python-Script (Thonny: Python IDE)
+
+Vorgehensweise:
+- vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?)
+- Recherche Hardware (Motoren: Servo, Stepper, Drehmoment, Speisung), Komponenten, mögl. Umsetzung, Materialien
+- Inventar Material, vorh. Material
+- Zeitplan (Termine)
+- Idee / Skizze Konstruktion (Umlenkung/Getriebe/Kraftübertragung) 
+- Materialbezug, Bestellung der nötigen Teile/Hardware
+- 
+
 
 
