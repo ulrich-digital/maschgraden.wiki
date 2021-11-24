@@ -59,6 +59,9 @@ https://www.youtube.com/watch?v=7m1dUC_UUts
 Katze mit Kopfdrehung (Zeitl. Aufwand: 3-4 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
+Skelett, welches die Armee (1 Achse) und Kopf (2 Achsen) bewegt:
+https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-mit-dem-raspi/
+
 Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
