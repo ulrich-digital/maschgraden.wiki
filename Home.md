@@ -102,8 +102,8 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 - Einpacken, Überziehen des Skeletts, Ausstopfen/polstern
 
 ### Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente):
-- Oberkörper Hebel 30 Grad, Hebel ca. 60 cm, Gewicht 1000g -> ca. 7Nm
-- Unterarm Hebel 45 Grad, Hebel ca. 35 cm, Gewicht 500g -> ca. 2Nm
+- Oberkörper Hebel 30 Grad, Hebel ca. 60 cm, Gewicht 2000g: M = r x F, M = 0.6m x 10 N -> 12Nm
+- Unterarm Hebel 45 Grad, Hebel ca. 35 cm, Gewicht 1000g -> 3.5Nm
 - Handgelenk Drehung 90 Grad, Gewicht 300g
 - Kopf Hebel 30 Grad ca. 20 cm, Gewicht 250g -> 0.5Nm
 - Kopf Drehung 120 Grad, Gewicht 250g
