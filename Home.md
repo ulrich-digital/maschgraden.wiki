@@ -33,6 +33,11 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 
 ***********************
 
+Know How:
+DC Motor -> Gleichstrommotor dreht kontinuierlich (Einsatz: Lüfter, Autoräder)
+Servo Motor -> Servomotor dreht sich nicht frei und kontinuierlich, hat Drehbegrenzung (Einsatz: Roboterarmen, -beinen)
+Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstände – beispielsweise im Rahmen von automatisierten Prozessen – präzise platziert und ausgerichtet werden müssen. 
+
 Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
 * 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
@@ -48,6 +53,7 @@ Zusätzlich benötigtes Material:
   Anstatt Stepper eher Servo Motoren verwenden : Standard Size - High Torque - Metal Gear Servo Drehmoment: 10 kg-cm [https://www.adafruit.com/product/1142]
 * 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) [https://www.adafruit.com/product/2348] (1 Reserve)
 * 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223] (2 Reserve)
+* 
 
 Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
