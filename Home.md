@@ -39,8 +39,8 @@ Servo Motor -> Servomotor dreht sich nicht frei und kontinuierlich, hat Drehbegr
 Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstände – beispielsweise im Rahmen von automatisierten Prozessen – präzise platziert und ausgerichtet werden müssen. <br>
 
 ### Know How Drehmoment:
-Drehmoment (M) = Kraft (F) • Hebellänge (s) 
-1 N = 0.1 kg
+Drehmoment (M) = Kraft (F) • Hebellänge (s) <br>
+1 N = 0.1 kg<br>
 
 ### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
