@@ -42,7 +42,8 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 Drehmoment (M) = Kraft (F) • Hebellänge (s) <br>
 1 N = 0.1 kg<br>
 Online berechnen: [https://www.wolfgang-frank.eu/drehmoment.php](https://www.wolfgang-frank.eu/drehmoment.php)
-Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm](http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm)
+Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm](http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm)<br>
+[https://www.maschinenbau-wissen.de/skript3/mechanik/kinetik/285-flaschenzug-berechnen](https://www.maschinenbau-wissen.de/skript3/mechanik/kinetik/285-flaschenzug-berechnen)
 
 ### Gearbox / Transmission 
 Gearbox: [https://www.youtube.com/watch?v=JrIalYyNCE0](https://www.youtube.com/watch?v=JrIalYyNCE0)<br>
