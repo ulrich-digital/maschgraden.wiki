@@ -33,10 +33,14 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 
 ***********************
 
-Know How:
+Know How Motoren:
 DC Motor -> Gleichstrommotor dreht kontinuierlich (Einsatz: Lüfter, Autoräder)
 Servo Motor -> Servomotor dreht sich nicht frei und kontinuierlich, hat Drehbegrenzung (Einsatz: Roboterarmen, -beinen)
 Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstände – beispielsweise im Rahmen von automatisierten Prozessen – präzise platziert und ausgerichtet werden müssen. 
+
+Know How Drehmoment:
+Drehmoment (M) = Kraft (F) • Hebellänge (s) 
+1 N = 0.1 kg
 
 Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
