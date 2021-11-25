@@ -43,6 +43,10 @@ Drehmoment (M) = Kraft (F) • Hebellänge (s) <br>
 1 N = 0.1 kg<br>
 Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm](http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm)
 
+### Gearbox / Transmission 
+Gearbox: [https://www.youtube.com/watch?v=JrIalYyNCE0](https://www.youtube.com/watch?v=JrIalYyNCE0)<br>
+Nema 17 mit Planetengetriebe: [https://www.omc-stepperonline.com/de/nema-17-schrittmotore-bipolar-l-48mm-w-getriebeubersetzung-14-1-planetengetriebe.html](https://www.omc-stepperonline.com/de/nema-17-schrittmotore-bipolar-l-48mm-w-getriebeubersetzung-14-1-planetengetriebe.html)
+
 ### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
 * 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
