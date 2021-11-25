@@ -126,5 +126,3 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 * [https://www.bastelgarage.ch/](https://www.bastelgarage.ch/)
 * [https://www.omc-stepperonline.com/](https://www.omc-stepperonline.com/)
 
-Geschätzte Zeit anhand Beispielprojekt (2 Motoren): https://learn.adafruit.com/wizzy-a-needle-felted-cat/details-dot-dot-dot-details
-ca. 2. Monate
