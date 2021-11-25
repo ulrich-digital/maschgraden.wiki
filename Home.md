@@ -41,7 +41,7 @@ Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstä
 ### Know How Drehmoment:
 Drehmoment (M) = Kraft (F) • Hebellänge (s) <br>
 1 N = 0.1 kg<br>
-Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm (http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm)]
+Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm]
 
 ### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
@@ -58,7 +58,6 @@ Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmomen
   Anstatt Stepper eher Servo Motoren verwenden : Standard Size - High Torque - Metal Gear Servo Drehmoment: 10 kg-cm [https://www.adafruit.com/product/1142]
 * 6x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) [https://www.adafruit.com/product/2348] (1 Reserve)
 * 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223] (2 Reserve)
-* 
 
 ### Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
