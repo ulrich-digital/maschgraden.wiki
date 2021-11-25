@@ -33,22 +33,22 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 
 ***********************
 
-Know How Motoren:
+### Know How Motoren:
 DC Motor -> Gleichstrommotor dreht kontinuierlich (Einsatz: Lüfter, Autoräder)<br>
 Servo Motor -> Servomotor dreht sich nicht frei und kontinuierlich, hat Drehbegrenzung (Einsatz: Roboterarmen, -beinen)<br>
 Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstände – beispielsweise im Rahmen von automatisierten Prozessen – präzise platziert und ausgerichtet werden müssen. <br>
 
-Know How Drehmoment:
+### Know How Drehmoment:
 Drehmoment (M) = Kraft (F) • Hebellänge (s) 
 1 N = 0.1 kg
 
-Vorhandenes Material:
+### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
 * 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
 * 3x Rasperry Pi 3 Model B 
 * 1x Large Enclosed Piezo Element w/Wires [https://www.adafruit.com/product/1739]
 
-Zusätzlich benötigtes Material:
+### Zusätzlich benötigtes Material:
 * 1x Mini External USB Stereo Speaker / USB Powered Speakers / Aktivboxen über Klinke
 * 1x Halbleiterrelais 230V
 * 2x LED / Spots
@@ -59,20 +59,20 @@ Zusätzlich benötigtes Material:
 * 8x GPIO Stacking Header, Extra-long 2x20 Pins [https://www.adafruit.com/product/2223] (2 Reserve)
 * 
 
-Controlling Stepper Motors:
+### Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
 
-Ähnliche Projekte:
+### Ähnliche Projekte:
 How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
 https://www.youtube.com/watch?v=7m1dUC_UUts
 
-Katze mit Kopfdrehung (Zeitl. Aufwand: 1.5/2 Wochen):
+### Katze mit Kopfdrehung (Zeitl. Aufwand: 1.5 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
-Skelett, welches die Armee (1 Achse) und Kopf (2 Achsen) bewegt:
+### Skelett, welches die Armee (1 Achse) und Kopf (2 Achsen) bewegt:
 https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-mit-dem-raspi/
 
-Bisher:
+### Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
 - Recherche zus. Hardware bei Adafruit (vorbehaltliche Bestellliste)
@@ -83,7 +83,7 @@ Bisher:
 - Test versch. Netzteile / Speisung mit 12V/1A (Fibration Motor) und 5V/0.65A
 - Test Sensor (ausstehend) 
 
-Vorgehensweise/Projektbeschreibung:
+### Vorgehensweise/Projektbeschreibung:
 - Recherche: vorhandene/mögliche Projekte (wie umgesetzt?, was verwendet? wieviel Zeit benötigt?, Kompetenzen/Wissen?)
 - Übersichtsplan/Skizze mit Abmessungen, Detail: Mechanik/Konstruktion, Beschreibung der Bewegungen/Mechanik (Umlenkung/Getriebe/Kraftübertragung)
 - Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente)
@@ -101,9 +101,7 @@ Vorgehensweise/Projektbeschreibung:
 - Scripte aneinanderhängen/zusammenführen und gesamter Ablauf testen
 - Einpacken, Überziehen des Skeletts, Ausstopfen/polstern
 
-
-
-Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente):
+### Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmomente):
 - Oberkörper Hebel 30 Grad, Hebel ca. 60 cm, Gewicht 1000g -> ca. 7Nm
 - Unterarm Hebel 45 Grad, Hebel ca. 35 cm, Gewicht 500g -> ca. 2Nm
 - Handgelenk Drehung 90 Grad, Gewicht 300g
