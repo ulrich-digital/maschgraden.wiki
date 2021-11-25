@@ -62,7 +62,7 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/us
 How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
 https://www.youtube.com/watch?v=7m1dUC_UUts
 
-Katze mit Kopfdrehung (Zeitl. Aufwand: 3-4 Wochen):
+Katze mit Kopfdrehung (Zeitl. Aufwand: 1.5/2 Wochen):
 https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 
 Skelett, welches die Armee (1 Achse) und Kopf (2 Achsen) bewegt:
