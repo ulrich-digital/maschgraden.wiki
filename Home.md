@@ -68,9 +68,14 @@ Nema 17 mit Planetengetriebe: [https://www.omc-stepperonline.com/de/nema-17-schr
 ### Controlling Stepper Motors:
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/using-stepper-motors
 
-### Mechanik / Verbinden Cardboard
+### Mechanik / Verbindungen / Gelenke / Material
 * Plastic Pop Rivets for Cardboard Crafts: [https://www.adafruit.com/product/3821](https://www.adafruit.com/product/3821)
-
+* Cardboard / Karton 
+* Heissleim
+* Japanmesser/Schere
+* Packfüllmaterial
+* Watte / Holzwolle
+* 
 
 ### Ähnliche Projekte:
 How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
