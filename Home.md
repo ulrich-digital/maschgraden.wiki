@@ -77,6 +77,9 @@ https://learn.adafruit.com/wizzy-a-needle-felted-cat?embeds=allow
 ### Skelett, welches die Armee (1 Achse) und Kopf (2 Achsen) bewegt:
 https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-mit-dem-raspi/
 
+### Flying Mask mit Riemenscheibe/Umlenkrolle
+[https://www.dfrobot.com/blog-540.html](https://www.dfrobot.com/blog-540.html)
+
 ### Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
