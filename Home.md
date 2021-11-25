@@ -41,7 +41,7 @@ Stepper Motor -> Grundsätzlich wird der Schrittmotor eingesetzt, wenn Gegenstä
 ### Know How Drehmoment:
 Drehmoment (M) = Kraft (F) • Hebellänge (s) <br>
 1 N = 0.1 kg<br>
-Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm]
+Ausführlich: [http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm](http://www.minicles.de/physik/arbeitundleistung/hebel%20drehmoment.htm)
 
 ### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
