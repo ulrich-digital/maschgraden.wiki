@@ -101,4 +101,4 @@ Detailbeschreibung Bewegungsabläufe (Achsen, Hub/Drehung, Umlenkung, Drehmoment
 - Kopf Drehung 120 Grad, Gewicht 250g
 
 Geschätzte Zeit anhand Beispielprojekt (2 Motoren): https://learn.adafruit.com/wizzy-a-needle-felted-cat/details-dot-dot-dot-details
-ca. 3. Monate
+ca. 2. Monate
