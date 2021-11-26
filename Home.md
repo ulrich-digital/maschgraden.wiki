@@ -75,7 +75,6 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/us
 * Japanmesser/Schere
 * Packfüllmaterial
 * Watte / Holzwolle
-* 
 
 ### Ähnliche Projekte:
 How to make Skeleton head look at you w/ Raspberry Pi & OpenCV
@@ -131,4 +130,5 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 * [https://www.amazon.de/](https://www.amazon.de/)
 * [https://www.bastelgarage.ch/](https://www.bastelgarage.ch/)
 * [https://www.omc-stepperonline.com/](https://www.omc-stepperonline.com/)
+* [https://www.architekturbedarf.de/](https://www.architekturbedarf.de/)
 
