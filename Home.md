@@ -51,6 +51,9 @@ Nema 17 mit Planetengetriebe: [https://www.omc-stepperonline.com/de/nema-17-schr
 
 ### Vorhandenes Material:
 * 6x Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA
+* 1x Nema 17 Schrittmotor - 1.2A - 0,2Nm (Usongshine)
+* 1x Joy-it Schrittmotor Nema17-04 0.45 Nm 1.5 A Wellen-Durchmesser: 4.5 mm 
+* 1x Stepping Motor Sy-
 * 1x DC+Stepper Motor HAT (2 Steppers, 1.2A per motor, 3A max) 
 * 3x Rasperry Pi 3 Model B 
 * 1x Large Enclosed Piezo Element w/Wires [https://www.adafruit.com/product/1739]
