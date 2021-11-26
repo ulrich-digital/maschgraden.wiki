@@ -89,6 +89,8 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 ### Flying Mask mit Riemenscheibe/Umlenkrolle
 [https://www.dfrobot.com/blog-540.html](https://www.dfrobot.com/blog-540.html)
 
+### Walking Hand
+
 ### Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
 - Inventar und Sortierung vorhandene Hardware (siehe Adafruit Order List)
