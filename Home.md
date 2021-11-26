@@ -90,6 +90,7 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 [https://www.dfrobot.com/blog-540.html](https://www.dfrobot.com/blog-540.html)
 
 ### Walking Hand
+[https://learn.adafruit.com/crawling-hand-with-CPX-and-MakeCode](https://learn.adafruit.com/crawling-hand-with-CPX-and-MakeCode)
 
 ### Bisher:
 - Beschreibung Idee / Anforderung (vorhanden): zwei lebengrosse Maskeraden, die an einem Tisch sitzen und sich individuell bewegen
