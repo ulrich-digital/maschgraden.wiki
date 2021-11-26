@@ -138,6 +138,7 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 * [https://www.omc-stepperonline.com/](https://www.omc-stepperonline.com/)
 * [https://www.architekturbedarf.de/](https://www.architekturbedarf.de/)
 
-*** Knock / Vibration Sensor 
+### Knock / Vibration Sensor 
 * Interfacing Knock Sensor Module KY-031 in Raspberry Pi:
   [https://iot-guider.com/raspberrypi/interfacing-knock-sensor-module-ky-031-raspberry-pi/](https://iot-guider.com/raspberrypi/interfacing-knock-sensor-module-ky-031-raspberry-pi/)
+* [https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/](https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/)
