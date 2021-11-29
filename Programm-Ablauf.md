@@ -2,6 +2,11 @@
 1. Auf Sensor warten
 2. Wenn Sensor auslöst: Funktion zum_wohl aufrufen
 
+## Anforderungen/Überlegungen
+* Programm-Autostart, wenn Raspberry Pi bootet
+* Stromausfall-Handling? Möglichkeit einen Parameter zu speichern (läuft)?
+* Zustandsanzeige?
+
 ### Funktion zum_wohl
 ```
 function zum_wohl(){
