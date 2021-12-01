@@ -149,3 +149,12 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Auf der anderen Seite befinden sich an jedem Relais 3 Anschlüsse (siehe Bild unten): Je nachdem ob am IN-Pin ein LOW (0V) oder HIGH (3,3V oder 5V) anliegt wird entweder der Schalter zwischen Mitte und rechts, oder Open center und links. Wenn Sie alle 3 Pins beschalten, können Sie das Relais als eine Art Schalter verwenden, links oder rechts frei lassen hat die Wirkung eines Ein-/Ausschalters. Wo VCC oder Masse angeschlossen sind (Mitte oder rechts/links) spielt keine Rolle.
 * Wer Geräte mit hohen Spannungen anschließen möchte, sollte entweder genau wissen was er tut oder einen Elektriker fragen! 230V sind lebensgefährlich. Achten Sie besonders auf die Spezifikationen des Relais und nehmen Sie nach Möglichkeit keine zwielichtigen Teile aus China (was im Low-Power-Bereich egal ist, aber bei höheren Spannungen sollte man etwas mehr ausgeben und bewährte Produkte nehmen). Für Schäden übernehme ich keine Haftung!
 * [https://tutorials-raspberrypi.com/raspberry-pi-control-relay-switch-via-gpio/](https://tutorials-raspberrypi.com/raspberry-pi-control-relay-switch-via-gpio/)
+
+### Stacking HATs & Addressing the HATs
+[https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/stacking-hats)
+* Board 0: Address = 0x60 Offset = binary 0000 (no jumpers required)
+* Board 1: Address = 0x61 Offset = binary 0001 (bridge A0)
+* Board 2: Address = 0x62 Offset = binary 0010 (bridge A1, the one above A0)
+* Board 3: Address = 0x63 Offset = binary 0011 (bridge A0 & A1, two bottom jumpers)
+* Board 4: Address = 0x64 Offset = binary 0100 (bridge A2, middle jumper)
+
