@@ -145,6 +145,7 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 
 ### Raspberry Pi: Control Relay switch via GPIO SETUP
 * Adafruit Power Relay FeatherWing [https://learn.adafruit.com/adafruit-power-relay-featherwing](https://learn.adafruit.com/adafruit-power-relay-featherwing)
+* Basic tutorial of how to setup a 5V Relay with the Raspberry Pi. [http://www.piddlerintheroot.com/5v-relay/](http://www.piddlerintheroot.com/5v-relay/)
 * Der Aufbau ist sehr einfach, da alle Pins beschriftet sind. Links (GND) kommt auf Pin 6 des Pi (GND), der rechte Pin (VCC) kommt auf 3V3 (Pin 1) des Pis. Je nachdem, wie viele der Relais Sie steuern möchten, müssen Sie eine entsprechende Anzahl von GPIOs an die IN-Pins anschließen. Es wird empfohlen einen kleinen Widerstand zwischen Pi und Relais zu setzen, ist aber bei 3V3 nicht zwingend notwendig.
 Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1kΩ) zwischen die GPIOs und die IN-Pins legen.
 * Auf der anderen Seite befinden sich an jedem Relais 3 Anschlüsse (siehe Bild unten): Je nachdem ob am IN-Pin ein LOW (0V) oder HIGH (3,3V oder 5V) anliegt wird entweder der Schalter zwischen Mitte und rechts, oder Open center und links. Wenn Sie alle 3 Pins beschalten, können Sie das Relais als eine Art Schalter verwenden, links oder rechts frei lassen hat die Wirkung eines Ein-/Ausschalters. Wo VCC oder Masse angeschlossen sind (Mitte oder rechts/links) spielt keine Rolle.
