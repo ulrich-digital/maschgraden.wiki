@@ -161,4 +161,4 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Board 4: Address = 0x64 Offset = binary 0100 (bridge A2, middle jumper)
 
 ### Tests
-* 2 Steppers vor- und rückwärts: stepper.py
+* 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
