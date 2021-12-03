@@ -144,7 +144,7 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 * Interfacing Vibration Switch Module KY-002 in Raspberry Pi [https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/](https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/)
 
 ### Raspberry Pi: Control Relay switch via GPIO SETUP
-* [https://www.youtube.com/watch?v=-WkswjVAd3A](https://www.youtube.com/watch?v=-WkswjVAd3A)
+* [https://www.youtube.com/watch?v=a394nmfRlbg](https://www.youtube.com/watch?v=a394nmfRlbg)
 * Adafruit Power Relay FeatherWing [https://learn.adafruit.com/adafruit-power-relay-featherwing](https://learn.adafruit.com/adafruit-power-relay-featherwing)
 * Basic tutorial of how to setup a 5V Relay with the Raspberry Pi. [http://www.piddlerintheroot.com/5v-relay/](http://www.piddlerintheroot.com/5v-relay/)
 * Der Aufbau ist sehr einfach, da alle Pins beschriftet sind. Links (GND) kommt auf Pin 6 des Pi (GND), der rechte Pin (VCC) kommt auf 3V3 (Pin 1) des Pis. Je nachdem, wie viele der Relais Sie steuern möchten, müssen Sie eine entsprechende Anzahl von GPIOs an die IN-Pins anschließen. Es wird empfohlen einen kleinen Widerstand zwischen Pi und Relais zu setzen, ist aber bei 3V3 nicht zwingend notwendig.
