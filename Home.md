@@ -168,7 +168,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 [https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
 
 # Datei Ablage NAS
-* \\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster](\\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster
+* \\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster
 
 ### Tests
 * 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
