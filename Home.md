@@ -169,3 +169,4 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Tests
 * 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
+* Relais ein- und ausschalten: [https://github.com/matthiasulrich/maschgraden/blob/main/relais.py](https://github.com/matthiasulrich/maschgraden/blob/main/relais.py)
