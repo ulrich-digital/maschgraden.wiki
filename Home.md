@@ -168,6 +168,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 [https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
 
 # Datei Ablage NAS
+* SD Karte Abbild Raspberry Pi
 * \\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster
 
 ### Tests
