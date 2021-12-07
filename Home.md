@@ -142,6 +142,7 @@ https://www.raspberry-pi-geek.de/ausgaben/rpg/2017/12/gruselspass-zu-halloween-m
 * Interfacing Knock Sensor Module KY-031 in Raspberry Pi:
   [https://iot-guider.com/raspberrypi/interfacing-knock-sensor-module-ky-031-raspberry-pi/](https://iot-guider.com/raspberrypi/interfacing-knock-sensor-module-ky-031-raspberry-pi/)
 * Interfacing Vibration Switch Module KY-002 in Raspberry Pi [https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/](https://iot-guider.com/raspberrypi/vibration-switch-module-ky-002-in-raspberry-pi/)
+* [https://sensorkit.joy-it.net/de/sensors/ky-002](https://sensorkit.joy-it.net/de/sensors/ky-002)
 * [https://tutorials-raspberrypi.de/raspberry-pi-mcp3008-analoge-signale-auslesen/](https://tutorials-raspberrypi.de/raspberry-pi-mcp3008-analoge-signale-auslesen/)
 * [http://www.piddlerintheroot.com/vibration-sensor/](http://www.piddlerintheroot.com/vibration-sensor/)
 
