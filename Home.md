@@ -175,3 +175,9 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Tests
 * 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
 * Relais ein- und ausschalten: [https://github.com/matthiasulrich/maschgraden/blob/main/relais.py](https://github.com/matthiasulrich/maschgraden/blob/main/relais.py)
+
+### Raspi vorbereiten
+* Raspi aktualisieren: [https://helpdeskgeek.com/how-to/how-to-update-raspberry-pi/](https://helpdeskgeek.com/how-to/how-to-update-raspberry-pi/)
+* Enable I2C Interface on the Raspberry Pi: [https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/]
+(https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/)
+* Python Installation of MotorKit Library: [https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/installing-software](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/installing-software)
