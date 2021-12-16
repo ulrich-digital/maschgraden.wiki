@@ -184,4 +184,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Python Installation of MotorKit Library: [https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/installing-software](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/installing-software)
 
 ### Grove - Piezo Vibration Sensor
-https://www.distrelec.at/Web/Downloads/_t/ds/101020031_eng_tds.pdf
+* [https://www.distrelec.at/Web/Downloads/_t/ds/101020031_eng_tds.pdf](https://www.distrelec.at/Web/Downloads/_t/ds/101020031_eng_tds.pdf)
+
+### Python
+* [https://pythonexamples.org/](https://pythonexamples.org/)
