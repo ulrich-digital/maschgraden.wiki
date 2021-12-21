@@ -189,5 +189,8 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Seeed Wiki
 * [https://wiki.seeedstudio.com/](https://wiki.seeedstudio.com/)
 
+### Seeed Grove Base Hat for Raspberry Pi
+* [https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/#installation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/#installation)
+
 ### Seeed Grove - Piezo Vibration Sensor
 * [https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/](https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/)
