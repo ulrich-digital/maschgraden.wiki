@@ -197,3 +197,6 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### KY-031, Klopfsensor Modul
 * [https://sensorkit.joy-it.net/de/sensors/ky-031](https://sensorkit.joy-it.net/de/sensors/ky-031)
+
+### Sound-Sensor (berrybase)
+* [https://www.instructables.com/Sound-Sensor-Raspberry-Pi/](https://www.instructables.com/Sound-Sensor-Raspberry-Pi/)
