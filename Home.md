@@ -188,3 +188,6 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Python
 * [https://pythonexamples.org/](https://pythonexamples.org/)
+
+### Seeed Wiki
+* [https://wiki.seeedstudio.com/](https://wiki.seeedstudio.com/)
