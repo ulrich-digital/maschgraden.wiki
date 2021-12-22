@@ -207,5 +207,6 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/
 * Potenziometer Piezo Vibration Sensor: gegen Uhrzeigersinn -> sensibler
 * grove_piezo_vibration_sensor 12
-* File "/home/pi/.local/bin/grove_piezo_vibration_sensor", 
-  File "/home/pi/.local/lib/python3.9/site-packages/grove/grove_piezo_vibration_sensor.py"
+* File "/home/pi/.local/bin/grove_piezo_vibration_sensor" 
+* File "/home/pi/.local/lib/python3.9/site-packages/grove/grove_piezo_vibration_sensor.py"
+* Path: /home/pi/grove.py/grove 
