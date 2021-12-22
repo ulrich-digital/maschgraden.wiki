@@ -203,3 +203,4 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Linux PI
 * sudo pcmanfm (Dateimanager als root öffnen)
+* i2cdetect -y 1
