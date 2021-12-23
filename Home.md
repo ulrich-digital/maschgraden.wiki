@@ -199,6 +199,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ![SW-420_Potenziometer_einstellen.png](https://githubmedia.ulrich.digital/SW-420_Potenziometer_einstellen.png)
 
+* Wenn das Modul stabil ist, wird der Schaltkreis eingeschaltet und der Ausgang ist hoch (HIGH). Wenn eine Bewegung oder Vibration auftritt, wird der Stromkreis kurz unterbrochen und der Ausgang ist niedrig (LOW).
 
 ### KY-031, Klopfsensor Modul
 * [https://sensorkit.joy-it.net/de/sensors/ky-031](https://sensorkit.joy-it.net/de/sensors/ky-031)
