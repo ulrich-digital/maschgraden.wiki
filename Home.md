@@ -192,8 +192,10 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Seeed Grove Base Hat for Raspberry Pi
 * [https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/#installation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/#installation)
 
-### Seeed Grove - Piezo Vibration Sensor
+### Seeed Grove - Piezo Vibration Sensor (SW-420)
 * [https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/](https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/)
+* Potenziometer einstellen:
+![SW-420_Potenziometer_einstellen.png](https://githubmedia.ulrich.digital/SW-420_Potenziometer_einstellen.png)
 
 ### KY-031, Klopfsensor Modul
 * [https://sensorkit.joy-it.net/de/sensors/ky-031](https://sensorkit.joy-it.net/de/sensors/ky-031)
@@ -206,7 +208,3 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * i2cdetect -y 1
 * https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/
 * Potenziometer Piezo Vibration Sensor: gegen Uhrzeigersinn -> sensibler
-* grove_piezo_vibration_sensor 12
-* File "/home/pi/.local/bin/grove_piezo_vibration_sensor" 
-* File "/home/pi/.local/lib/python3.9/site-packages/grove/grove_piezo_vibration_sensor.py"
-* Path: /home/pi/grove.py/grove 
