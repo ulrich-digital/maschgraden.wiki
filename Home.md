@@ -207,6 +207,6 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Linux PI
 * sudo pcmanfm (Dateimanager als root öffnen)
-* i2cdetect -y 1
-* https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/
-* Potenziometer Piezo Vibration Sensor: gegen Uhrzeigersinn -> sensibler
+* i2cdetect -y 1 (angeschlosse Devices anzeigen) 
+  mehr unter: [http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html)
+
