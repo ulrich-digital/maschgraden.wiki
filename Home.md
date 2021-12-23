@@ -194,6 +194,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Seeed Grove - Piezo Vibration Sensor (SW-420)
 * [https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/](https://wiki.seeedstudio.com/Grove-Piezo_Vibration_Sensor/)
+* 
 * Potenziometer einstellen: je kleiner die Spannung zwischen 6 (GND) und 7 (Vsen), je höher die Sensibilität des Sensors
 ![SW-420_Potenziometer_einstellen.png](https://githubmedia.ulrich.digital/SW-420_Potenziometer_einstellen.png)
 
