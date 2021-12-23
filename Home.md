@@ -186,6 +186,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Python
 * [https://pythonexamples.org/](https://pythonexamples.org/)
 * [https://www.python-lernen.de/](https://www.python-lernen.de/)
+* A Python module to control the GPIO on a Raspberry Pi: [https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/](https://sourceforge.net/p/raspberry-gpio-python/wiki/Inputs/)
 
 ### Seeed Wiki
 * [https://wiki.seeedstudio.com/](https://wiki.seeedstudio.com/)
