@@ -205,8 +205,11 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Sound-Sensor (berrybase)
 * [https://www.instructables.com/Sound-Sensor-Raspberry-Pi/](https://www.instructables.com/Sound-Sensor-Raspberry-Pi/)
 
-### Linux PI
+### Linux Pi
 * sudo pcmanfm (Dateimanager als root öffnen)
 * i2cdetect -y 1 (angeschlosse Devices anzeigen)<br /> 
   mehr unter: [http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html)
 
+*** Remote access with Pi
+* Download VNC Viewer: [https://www.realvnc.com/de/connect/download/viewer/windows/](https://www.realvnc.com/de/connect/download/viewer/windows/)
+* Download PuTTY SSH-Client: [https://www.putty.org/](https://www.putty.org/) 
