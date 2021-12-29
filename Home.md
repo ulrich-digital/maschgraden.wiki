@@ -165,7 +165,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Board 3: Address = 0x63 Offset = binary 0011 (bridge A0 & A1, two bottom jumpers)
 * Board 4: Address = 0x64 Offset = binary 0100 (bridge A2, middle jumper)
 
-![Servo_hat](https://githubmedia.ulrich.digital/adafruit_products_MetroM4_Servo_Shield_Servo_bb.jpg)
+![Servo_hat](https://githubmedia.ulrich.digital/raspberry_pi_oneservo.jpg)
 
 # Raspberry Pi Belegung GPIO
 [https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
