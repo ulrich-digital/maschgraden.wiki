@@ -168,9 +168,12 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 # Raspberry Pi Belegung GPIO
 [https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
 
-# Datei Ablage NAS
+### Datei Ablage NAS
 * SD Karte Abbild Raspberry Pi
 * \\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster
+
+### Datei Ablage githubmedia
+* [/githubmedia.ulrich.digital](/githubmedia.ulrich.digital)
 
 ### Tests
 * 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
