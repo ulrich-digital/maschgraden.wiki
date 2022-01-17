@@ -222,3 +222,13 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 ### Remote access with Pi
 * Download VNC Viewer: [https://www.realvnc.com/de/connect/download/viewer/windows/](https://www.realvnc.com/de/connect/download/viewer/windows/)
 * Download PuTTY SSH-Client: [https://www.putty.org/](https://www.putty.org/) 
+
+### Recap
+* Wenig Erfahrung, resp. nur Grundkenntnisse in Elektronik und Motorentechnik -> Erarbeitung Grundkenntnisse -> Zuziehen von einer Fachperson
+* Dokumentationsgrad, resp. Beispiele bei Adafruit betreffend Ansteuerung Servo-Motoren über Servo Hat rudimentär. 
+* Verschiedene Bibliotheken betreffend Ansteuerung Motoren -> allenfalls andere Bibliothek für die Motorensteuerung verwenden
+* Messung der Spannung, resp. der Leistungsaufnahme der Motoren (Allenfalls Oszilloskop zur Fehlersuche anstatt Multimeter)
+* Dimensionierung, Auslegung der Motoren (Drehmoment) erst nach Kenntnisse der Kräfte (Drehmomente) festlegen
+* Servomotoren, wie ein Stepper verwenden
+* Problem der Fehlersuche (Oszilloskop) -> Spannungsabfall wird durch was hervorgerufen? Lösungsansatz: 1. Netzteil mit mehr Leistung verwenden (5/6V mit > 10 A), 2. Kondensator für die Bufferung (min. 1000mF)
+* Positionierung Servo, resp. Nullung/Reset Winkel (Speicherung des Nullpunkts) -> zusätzliche Recherche     
