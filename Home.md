@@ -225,10 +225,13 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 
 ### Recap
 * Wenig Erfahrung, resp. nur Grundkenntnisse in Elektronik und Motorentechnik -> Erarbeitung Grundkenntnisse -> Zuziehen von einer Fachperson
-* Dokumentationsgrad, resp. Beispiele bei Adafruit betreffend Ansteuerung Servo-Motoren über Servo Hat rudimentär. 
-* Verschiedene Bibliotheken betreffend Ansteuerung Motoren -> allenfalls andere Bibliothek für die Motorensteuerung verwenden
-* Messung der Spannung, resp. der Leistungsaufnahme der Motoren (Allenfalls Oszilloskop zur Fehlersuche anstatt Multimeter)
+* Dokumentationsgrad, resp. Beispiele bei Adafruit betreffend Ansteuerung Servo-Motoren über Servo Hat eher rudimentär. 
+* Verschiedene Bibliotheken betreffend Ansteuerung Motoren -> allenfalls andere Bibliothek für die Motorensteuerung als bestehende verwenden
+* Messung der Spannung, resp. der Leistungsaufnahme der Motoren (Allenfalls Oszilloskop zur Fehlersuche anstatt Multimeter verwenden)
 * Dimensionierung, Auslegung der Motoren (Drehmoment) erst nach Kenntnisse der Kräfte (Drehmomente) festlegen
-* Servomotoren, wie ein Stepper verwenden
+* Servomotoren, wie Stepper verwenden
 * Problem der Fehlersuche (Oszilloskop) -> Spannungsabfall wird durch was hervorgerufen? Lösungsansatz: 1. Netzteil mit mehr Leistung verwenden (5/6V mit > 10 A), 2. Kondensator für die Bufferung (min. 1000mF)
-* Positionierung Servo, resp. Nullung/Reset Winkel (Speicherung des Nullpunkts) -> zusätzliche Recherche     
+* Positionierung Servo, resp. Nullung/Reset Winkel (Speicherung des Nullpunkts) -> zusätzliche Recherche
+* Statische IP-Adresse für Raspberry (anstatt dynamische) vergeben
+* Zus. Recherche -> Motoren abschalten
+     
