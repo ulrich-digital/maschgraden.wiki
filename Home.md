@@ -24,7 +24,7 @@ Domino:
 * 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
 
 
-![](https://githubmedia.ulrich.digital/1142-06.jpg)
+![](https://githubmedia.ulrich.digital/421585-1-800x800.jpg)
 [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
 
 ![](https://githubmedia.ulrich.digital/5298-03.jpg)
