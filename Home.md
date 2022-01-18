@@ -13,21 +13,23 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 
 ### Motoren
 Blätz:
-* 3x Oberkörper-Aufrichter (Rumpf) | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
-* 1x Oberarm-Heber | [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
-* 1x Hand-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
-* 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
+* 3x Oberkörper-Aufrichter (Rumpf) | DSS-M15S ca. 15 kg/cm bei 5V
+* 1x Oberarm-Heber | TowerPro MG959 ca. 30 kg/cm bei 5V
+* 1x Hand-Dreher | DSS-M15S ca. 15 kg/cm bei 5V
+* 1x Kopf-Dreher | DSS-M15S ca. 15 kg/cm bei 5V
 
 Domino:
-* 3x Oberkörper-Aufrichter (Rumpf)| [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
-* 1x Oberarm-Heber | [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
-* 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
+* 3x Oberkörper-Aufrichter (Rumpf)| DSS-M15S ca. 15 kg/cm bei 5V
+* 1x Oberarm-Heber | TowerPro MG959 ca. 30 kg/cm bei 5V
+* 1x Kopf-Dreher | DSS-M15S ca. 15 kg/cm bei 5V
 
 
 ![](https://githubmedia.ulrich.digital/421585-1-800x800.jpg)
-[Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142) ca. 10 kg/cm bei 5V
+
+[15Kg 270° Servo DSS-M15S mit Metallgetriebe](https://www.bastelgarage.ch/15kg-270-servo-dss-m15s-mit-metallgetriebe) ca. 15 kg/cm bei 5V
 
 ![](https://githubmedia.ulrich.digital/5298-03.jpg)<br>
+
 [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
 
 Minikit zur Ansteuerung der Servos (bis zu 16 Servos)
