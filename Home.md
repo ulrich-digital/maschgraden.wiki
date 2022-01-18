@@ -23,6 +23,9 @@ Domino:
 * 1x Oberarm-Heber | [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
 * 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
 
+
+![](https://githubmedia.ulrich.digital/1142-06.jpg)
+
 = [Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2327?gclid=CjwKCAiAiKuOBhBQEiwAId_sKy79LMdK-uE22Mh_uo42yFC1nTC_CjwAPtGaj9K9wa9SpzszTgzfZxoC768QAvD_BwE)
 
 ### Lautsprecher
