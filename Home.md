@@ -12,19 +12,21 @@ https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
 ### Raspberry Pi
 
 ### Motoren
-* 2x Körper-Aufrichter
-* 2x Handwinkler
-* 2x Kopf-Dreher
-* 2x Kopf-Neiger
-* 1x Orangen-Rad
-  
-= 5x Adafruit DC Stepper Motor HAT https://www.adafruit.com/product/2348#description
-(2 Stepper pro HAT)
+Blätz:
+* 3x Oberkörper-Aufrichter (Rumpf) | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
+* 1x Oberarm-Heber | [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
+* 1x Hand-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
+* 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
 
+Domino:
+* 3x Oberkörper-Aufrichter (Rumpf)| [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
+* 1x Oberarm-Heber | [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
+* 1x Kopf-Dreher | [Standard Size - High Torque - Metal Gear Servo MG995R](https://www.adafruit.com/product/1142)ca. 10 kg/cm bei 5V
+
+= [Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2327?gclid=CjwKCAiAiKuOBhBQEiwAId_sKy79LMdK-uE22Mh_uo42yFC1nTC_CjwAPtGaj9K9wa9SpzszTgzfZxoC768QAvD_BwE)
 
 ### Lautsprecher
 * 1x Narrentanz
-* 1x "Ping" bei Orangenausgabe
 
 ### Licht
 * 3x Scheinwerfer im Fenster
