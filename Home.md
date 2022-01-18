@@ -30,7 +30,8 @@ Domino:
 ![](https://githubmedia.ulrich.digital/5298-03.jpg)
 [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
 
-= [Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2327?gclid=CjwKCAiAiKuOBhBQEiwAId_sKy79LMdK-uE22Mh_uo42yFC1nTC_CjwAPtGaj9K9wa9SpzszTgzfZxoC768QAvD_BwE)
+Minikit zur Ansteuerung der Servos (bis zu 16 Servos)
+[Adafruit 16-Channel PWM / Servo HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2327?gclid=CjwKCAiAiKuOBhBQEiwAId_sKy79LMdK-uE22Mh_uo42yFC1nTC_CjwAPtGaj9K9wa9SpzszTgzfZxoC768QAvD_BwE)
 
 ### Lautsprecher
 * 1x Narrentanz
