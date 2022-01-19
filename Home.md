@@ -234,6 +234,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Auflösung PI wechseln unter: /boot/config.txt -> 
 framebuffer_width=1920
 framebuffer_height=1080
+* Auszuführende Python-Datei: /home/pi/latest.py
 
 ### Remote access with Pi
 * Download VNC Viewer: [https://www.realvnc.com/de/connect/download/viewer/windows/](https://www.realvnc.com/de/connect/download/viewer/windows/)
