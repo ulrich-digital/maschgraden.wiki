@@ -230,6 +230,10 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * i2cdetect -y 1 (angeschlosse Devices anzeigen)<br /> 
   mehr unter: [http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html](http://www.netzmafia.de/skripten/hardware/RasPi/RasPi_I2C.html)
 * Autorun Python Script Raspberry Pi: [https://www.raspberrypi-spy.co.uk/2015/02/how-to-autorun-a-python-script-on-raspberry-pi-boot/](https://www.raspberrypi-spy.co.uk/2015/02/how-to-autorun-a-python-script-on-raspberry-pi-boot/)
+* Benutzer und Passwort SD-Karte: hallovelo21
+* Auflösung PI wechseln unter: /boot/config.txt -> 
+framebuffer_width=1920
+framebuffer_height=1080
 
 ### Remote access with Pi
 * Download VNC Viewer: [https://www.realvnc.com/de/connect/download/viewer/windows/](https://www.realvnc.com/de/connect/download/viewer/windows/)
