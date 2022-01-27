@@ -250,5 +250,6 @@ framebuffer_height=1080
 * Problem der Fehlersuche (Oszilloskop) -> Spannungsabfall wird durch was hervorgerufen? Lösungsansatz: 1. Netzteil mit mehr Leistung verwenden (5/6V mit > 10 A), 2. Kondensator für die Bufferung (min. 1000mF)
 * Positionierung Servo, resp. Nullung/Reset Winkel (Speicherung des Nullpunkts) -> zusätzliche Recherche
 * Statische IP-Adresse für Raspberry (anstatt dynamische) vergeben
+* Servo-Hat: Cache/Memory Effekt?
 * Zus. Recherche -> Motoren abschalten
      
