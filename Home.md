@@ -252,4 +252,9 @@ framebuffer_height=1080
 * Statische IP-Adresse für Raspberry (anstatt dynamische) vergeben
 * Servo-Hat: Cache/Memory Effekt?
 * Zus. Recherche -> Motoren abschalten
-     
+
+### Kleinere Fehler bzw. mögliche Optimierungen
+* Bei den Armen liegt das Ellbogen-Scharnier unten, dies klemmt den Stoff unschön ein. Evtl. Armen neu konstruieren mit Scharnier möglichst oben.
+* Audio: Beginnt manchmal noch mit 1-2 Takten mitten des Narrentanzes, kurze Pause, dann von Beginn weg…
+* Blätz-Hebe-Arm verliert manchmal Torque
+* Easing-Effekt bei Bewegungen wäre noch nice.
