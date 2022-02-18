@@ -1,4 +1,3 @@
-Welcome to the maschgraden wiki!
 # Maschgraden-Schaufenster
 Setup für Maschgraden-Schaufenster
 
