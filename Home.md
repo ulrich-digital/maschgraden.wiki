@@ -256,5 +256,5 @@ framebuffer_height=1080
 * Bei den Armen liegt das Ellbogen-Scharnier unten, dies klemmt den Stoff unschön ein. Evtl. Armen neu konstruieren mit Scharnier möglichst oben.
 * Audio: Beginnt manchmal noch mit 1-2 Takten mitten des Narrentanzes, kurze Pause, dann von Beginn weg…
 * Blätz-Hebe-Arm verliert manchmal Torque
-* Zwischenspeicher / Cash Problematik (VNC, Servo-Hat)
 * Easing-Effekt bei Bewegungen wäre noch nice.
+* VNC/Thonny-Editor/Sevo-Hat/Raspberry Zwischenspeicher-Problematik (Cash) 
