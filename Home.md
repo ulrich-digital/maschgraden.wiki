@@ -24,12 +24,9 @@ Domino:
 
 ![421585-1-800x800](https://user-images.githubusercontent.com/12305781/169220252-3abe7192-a5f8-441b-b17a-e433a9a6a81a.jpg)
 
-
-![](https://githubmedia.ulrich.digital/421585-1-800x800.jpg)
-
 [15Kg 270° Servo DSS-M15S mit Metallgetriebe](https://www.bastelgarage.ch/15kg-270-servo-dss-m15s-mit-metallgetriebe) ca. 15 kg/cm bei 5V
 
-![](https://githubmedia.ulrich.digital/5298-03.jpg)<br>
+![5298-03](https://user-images.githubusercontent.com/12305781/169220314-57b9665c-e048-4fe3-8fc5-07b4643e0922.jpg)
 
 [TowerPro MG959](https://www.adafruit.com/product/5298): ca. 30 kg/cm bei 5V
 
@@ -178,7 +175,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * Board 3: Address = 0x63 Offset = binary 0011 (bridge A0 & A1, two bottom jumpers)
 * Board 4: Address = 0x64 Offset = binary 0100 (bridge A2, middle jumper)
 
-![Servo_hat](https://githubmedia.ulrich.digital/raspberry_pi_oneservo.jpg)
+![raspberry_pi_oneservo](https://user-images.githubusercontent.com/12305781/169220445-454b37ff-c06e-43e0-aebd-ae9a09d40a63.jpg)
 
 # Raspberry Pi Belegung GPIO
 [https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm](https://www.elektronik-kompendium.de/sites/raspberry-pi/1907101.htm)
@@ -187,8 +184,6 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * SD Karte Abbild Raspberry Pi
 * \\ulrichdigital\Dateiablage\Aktuelle Projekte\Maschgraden-Schaufenster
 
-### Datei Ablage githubmedia
-* [/githubmedia.ulrich.digital](/githubmedia.ulrich.digital)
 
 ### Tests
 * 2 Steppers vor- und rückwärts: [https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py](https://github.com/matthiasulrich/maschgraden/blob/main/stepper.py)
@@ -216,7 +211,7 @@ Stellt man 5V statt 3,3V auf VCC, sollte man unbedingt je einen Widerstand (~ 1k
 * [https://wiki.seeedstudio.com/Grove-Vibration_Sensor_SW-420/](https://wiki.seeedstudio.com/Grove-Vibration_Sensor_SW-420/)
 * Potenziometer einstellen: je kleiner die Spannung zwischen 6 (GND) und 7 (Vsen), je höher die Sensibilität des Sensors
 
-![SW-420_Potenziometer_einstellen.png](https://githubmedia.ulrich.digital/SW-420_Potenziometer_einstellen.png)
+<img width="659" alt="SW-420_Potenziometer_einstellen" src="https://user-images.githubusercontent.com/12305781/169220560-95f20688-4840-43bd-8bb2-f3e8dbca0302.png">
 
 * Wenn das Modul stabil ist, wird der Schaltkreis eingeschaltet und der Ausgang ist hoch (HIGH). Wenn eine Bewegung oder Vibration auftritt, wird der Stromkreis kurz unterbrochen und der Ausgang ist niedrig (LOW).
 
