@@ -22,6 +22,8 @@ Domino:
 * 1x Oberarm-Heber | TowerPro MG959 ca. 30 kg/cm bei 5V
 * 1x Kopf-Dreher | DSS-M15S ca. 15 kg/cm bei 5V
 
+![421585-1-800x800](https://user-images.githubusercontent.com/12305781/169220252-3abe7192-a5f8-441b-b17a-e433a9a6a81a.jpg)
+
 
 ![](https://githubmedia.ulrich.digital/421585-1-800x800.jpg)
 
