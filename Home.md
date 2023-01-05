@@ -255,3 +255,9 @@ framebuffer_height=1080
 * Blätz-Hebe-Arm verliert manchmal Torque
 * Easing-Effekt bei Bewegungen wäre noch nice.
 * VNC/Thonny-Editor/Sevo-Hat/Raspberry Zwischenspeicher-Problematik (Cash) 
+
+## Aufbau Bühnenbild
+
+![IMG_6024](https://user-images.githubusercontent.com/12305781/210801139-b559a38f-6cd4-4c6f-a500-8dd73f9494a1.jpg)
+![IMG_6025](https://user-images.githubusercontent.com/12305781/210801152-5a09bb9e-ef29-4b13-8137-32824c696b20.jpg)
+![IMG_6026](https://user-images.githubusercontent.com/12305781/210801161-08498948-ab80-4642-a041-8564c907f0b3.jpg)
