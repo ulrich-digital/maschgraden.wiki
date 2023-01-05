@@ -1,11 +1,11 @@
 # Maschgraden-Schaufenster
+![maeschge_02](https://user-images.githubusercontent.com/12305781/210803281-307efd4b-7e10-4a18-9d71-525f7774512b.jpg)
+Die Beschreibung des Projektes findet sich [hier](https://ulrich.digital/maschgraden-fenster-2/).
+
 Setup für Maschgraden-Schaufenster
 
-
 ### Anweisung an Schaufenster-Scheibe
-![maeschge_02](https://user-images.githubusercontent.com/12305781/210803281-307efd4b-7e10-4a18-9d71-525f7774512b.jpg)
 "Klopfe an die Scheibe und wecke die Maschgraden auf"
-Die Beschreibung des Projektes findet sich [hier](https://ulrich.digital/maschgraden-fenster-2/).
 
 ## Recherche
 https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi
